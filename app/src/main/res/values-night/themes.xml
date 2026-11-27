@@ -1,0 +1,31 @@
+<resources>
+    <style name="Theme.VyavharBook" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/maroon</item>
+        <item name="colorPrimaryVariant">@color/burgundy</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorSecondaryVariant">@color/gold_dark</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <item name="android:statusBarColor">@color/burgundy</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/charcoal</item>
+        <item name="colorOnSurfaceVariant">@color/muted_text</item>
+
+        <item name="materialCardViewStyle">@style/Widget.VyavharBook.Card</item>
+        <item name="textInputStyle">@style/Widget.VyavharBook.TextInputLayout</item>
+        <item name="materialButtonStyle">@style/Widget.VyavharBook.Button.Primary</item>
+        <item name="extendedFloatingActionButtonStyle">@style/Widget.VyavharBook.FAB</item>
+        <item name="chipStyle">@style/Widget.VyavharBook.Chip</item>
+
+        <item name="textAppearanceHeadline5">@style/TextAppearance.VyavharBook.Headline5</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearance.VyavharBook.Headline6</item>
+        <item name="textAppearanceSubtitle1">@style/TextAppearance.VyavharBook.Subtitle1</item>
+        <item name="textAppearanceSubtitle2">@style/TextAppearance.VyavharBook.Subtitle2</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.VyavharBook.Body1</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.VyavharBook.Body2</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.VyavharBook.Caption</item>
+    </style>
+</resources>

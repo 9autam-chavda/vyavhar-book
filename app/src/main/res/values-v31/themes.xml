@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.VyavharBook.Launcher" parent="Theme.VyavharBook">
+        <item name="android:windowSplashScreenBackground">@color/background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_app_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/ic_launcher_background</item>
+    </style>
+</resources>

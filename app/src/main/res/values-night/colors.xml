@@ -1,0 +1,22 @@
+<resources>
+    <color name="background">#111714</color>
+    <color name="surface">#1B2420</color>
+    <color name="charcoal">#F2F6F3</color>
+    <color name="muted_text">#A0ADA5</color>
+    <color name="primary">#00C48C</color>
+    <color name="primary_variant">#008C65</color>
+    <color name="maroon">#00C48C</color>
+    <color name="burgundy">#008C65</color>
+    <color name="gold">#00C48C</color>
+    <color name="gold_light">#BCEBDB</color>
+    <color name="gold_dark">#00C48C</color>
+    <color name="gold_subtle">#20352D</color>
+    <color name="outline">#36453D</color>
+    <color name="card_border">#2B3932</color>
+    <color name="divider">#2B3932</color>
+    <color name="received_green">#00C48C</color>
+    <color name="received_green_bg">#16372C</color>
+    <color name="given_maroon">#E87979</color>
+    <color name="given_maroon_bg">#3A2424</color>
+    <color name="neutral_badge_bg">#29342E</color>
+</resources>

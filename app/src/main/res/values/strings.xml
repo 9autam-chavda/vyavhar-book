@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">VYAVHAR BOOK</string>
+    <string name="home_title">VYAVHAR BOOK</string>
+    <string name="empty_events_title">No events yet</string>
+    <string name="empty_events_desc">Tap the + button to add a new wedding or function.</string>
+    <string name="btn_new_event">New Event</string>
+
+    <!-- Add/Edit Event -->
+    <string name="add_event_title">Add Event</string>
+    <string name="edit_event_title">Edit Event</string>
+    <string name="label_event_name">Event Name</string>
+    <string name="label_event_type">Event Type</string>
+    <string name="label_event_date">Date</string>
+    <string name="label_event_category">Category</string>
+    <string name="label_notes">Notes (Optional)</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_save_next">Save &amp; Next</string>
+    <string name="error_empty_name">Name cannot be empty</string>
+    <string name="msg_event_added">Event added</string>
+    <string name="msg_event_updated">Event updated</string>
+    
+    <string name="type_wedding">Wedding</string>
+    <string name="type_engagement">Engagement</string>
+    <string name="type_housewarming">Housewarming</string>
+    <string name="type_baby_function">Baby Function</string>
+    <string name="type_birthday">Birthday</string>
+    <string name="type_other">Other</string>
+
+    <string name="cat_my_function">My Function (Received Gifts)</string>
+    <string name="cat_other_function">Someone Else\'s Function (Given Gifts)</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete Event?</string>
+    <string name="dialog_delete_message">Are you sure you want to delete this event and all its entries? This action cannot be undone.</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+    
+    <!-- Item Event -->
+    <string name="entries_count">%1$d entries</string>
+    <string name="events_count">%1$d Events</string>
+    <string name="currency_symbol">₹</string>
+    <string name="currency_amount">%1$s %2$s</string>
+
+    <!-- Add Entry -->
+    <string name="add_entry_title">Add Entry</string>
+    <string name="edit_entry_title">Edit Entry</string>
+    <string name="label_person_name">Person Name</string>
+    <string name="label_village">Village/City</string>
+    <string name="label_amount">Amount (Rupees)</string>
+    <string name="label_gift_type">Entry Type</string>
+    <string name="type_cash">Cash</string>
+    <string name="type_gift">Gift (Item)</string>
+    <string name="label_gift_desc">Gift Description</string>
+    <string name="label_entry_note">Note (Optional)</string>
+    
+    <string name="chip_101">₹101</string>
+    <string name="chip_251">₹251</string>
+    <string name="chip_501">₹501</string>
+    <string name="chip_1001">₹1,001</string>
+    <string name="chip_2101">₹2,101</string>
+    <string name="chip_5001">₹5,001</string>
+
+    <string name="duplicate_title">Possible Duplicate</string>
+    <string name="duplicate_message">An entry for this person with the same amount already exists. Add anyway?</string>
+    <string name="btn_add_anyway">Add Anyway</string>
+    <string name="msg_entry_saved">Entry saved</string>
+    
+    <!-- Search & Home -->
+    <string name="hint_search_people">Search people...</string>
+    <string name="section_recent_events">Recent Events</string>
+    <string name="section_search_results">People matching \"%1$s\"</string>
+    <string name="empty_search_title">No people found</string>
+    <string name="empty_search_desc">Try searching for a different name or village.</string>
+
+    <string name="menu_backup">Backup Data</string>
+    <string name="menu_restore">Restore Data</string>
+    <string name="msg_backup_success">Backup saved successfully</string>
+    <string name="msg_backup_failed">Backup failed: %1$s</string>
+    <string name="msg_restore_success">Data restored successfully</string>
+    <string name="msg_restore_failed">Restore failed: %1$s</string>
+    <string name="dialog_restore_title">Restore Data</string>
+    <string name="dialog_restore_message">This will replace all current events, people, and entries with the data from the backup file. This cannot be undone. Proceed?</string>
+    <string name="msg_event_deleted">Event deleted</string>
+
+    <!-- Event Detail -->
+    <string name="menu_export_pdf">Export as PDF</string>
+    <string name="menu_export_csv">Export as CSV</string>
+    <string name="empty_no_results">No results for \"%1$s\"</string>
+    <string name="empty_no_entries">No entries yet</string>
+    <string name="dialog_delete_entry_title">Delete Entry</string>
+    <string name="dialog_delete_entry_message">Are you sure you want to delete this entry for %1$s?</string>
+    <string name="msg_entry_deleted">Entry deleted</string>
+    <string name="btn_undo">Undo</string>
+    <string name="msg_pdf_success">PDF exported successfully</string>
+    <string name="msg_pdf_failed">Failed to export PDF: %1$s</string>
+    <string name="msg_csv_success">CSV exported successfully</string>
+    <string name="msg_csv_failed">Failed to export CSV: %1$s</string>
+    <string name="label_total_cash">Total Cash</string>
+    <string name="label_total_entries">Total Entries</string>
+    <string name="hint_last_received">Last received: %1$s %2$d (%3$s, %4$s)</string>
+
+    <!-- People & Person Detail -->
+    <string name="title_people">People</string>
+    <string name="hint_search_name_village">Search name or village</string>
+    <string name="label_village_display">Village: %1$s</string>
+    <string name="label_net_balance">Net Balance</string>
+    <string name="title_person_detail">Person Detail</string>
+    <string name="label_relation_display">Relation: %1$s</string>
+    <string name="label_cash_summary">Cash Summary</string>
+    <string name="label_received">Received</string>
+    <string name="label_given">Given</string>
+    <string name="title_suggestion">Return-Gift Suggestion</string>
+    <string name="msg_suggestion_text">They gave %1$s %2$d at %3$s on %4$s.</string>
+    <string name="msg_no_suggestion">No past record of received cash gifts is available for reference.</string>
+    <string name="title_history">Vyavhar History</string>
+    <string name="menu_edit">Edit</string>
+    <string name="dialog_delete_person_title">Delete Person</string>
+    <string name="dialog_delete_person_message">Are you sure you want to delete %1$s?</string>
+    <string name="dialog_cannot_delete_title">Cannot Delete Person</string>
+    <string name="dialog_cannot_delete_message">This person has %1$d entries in the system. To maintain record integrity, you cannot delete a person who has gift records.</string>
+    <string name="msg_person_deleted">Person deleted</string>
+    
+    <!-- Add Edit Person -->
+    <string name="title_add_person">Add Person</string>
+    <string name="title_edit_person">Edit Person</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="label_relation">Relation (e.g. Brother, Friend)</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="msg_person_added">Person added</string>
+    <string name="msg_person_updated">Person updated</string>
+
+    <!-- Settings & Language -->
+    <string name="menu_settings">Settings</string>
+    <string name="title_settings">Settings</string>
+    <string name="label_language">App Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_gu">ગુજરાતી (Gujarati)</string>
+    <string name="lang_hi">हिन्दी (Hindi)</string>
+
+    <!-- Generic Labels -->
+    <string name="label_unknown">Unknown</string>
+    <string name="label_gift_display">Gift: %1$s</string>
+    <string name="label_gift_item">Gift Item</string>
+    <string name="label_date_header">Date: %1$s</string>
+    <string name="pdf_header_name">Name</string>
+    <string name="pdf_header_village">Village</string>
+    <string name="pdf_header_amount">Amount</string>
+    <string name="pdf_header_type">Type</string>
+    <string name="app_version">Version %1$s</string>
+
+    <!-- Redesign Overview & Navigation -->
+
+
+    <string name="overview_total_events">Total Events</string>
+    <string name="overview_total_amount">Total Recorded</string>
+    <string name="overview_total_entries">Total Gifts/Entries</string>
+    <string name="card_overview_title">Ledger Overview</string>
+    <string name="title_privacy_policy">Privacy &amp; Data Security</string>
+    <string name="desc_privacy_policy">100% Offline &amp; Private. Your ledger data stays solely on this device and is never uploaded anywhere.</string>
+    <string name="section_backup_restore">Backup &amp; Restore</string>
+    <string name="desc_backup">Export full database backup to a JSON file</string>
+    <string name="desc_restore">Restore database from a previously saved JSON backup file</string>
+    <string name="label_quick_shagun">Quick Shagun Amounts</string>
+    <string name="empty_people_title">People appear here when you record a contribution.</string>
+    <string name="a11y_edit_event">Edit %1$s</string>
+    <string name="a11y_delete_event">Delete %1$s</string>
+
+
+    <string name="total_lena_title">You’ll Get</string>
+    <string name="total_dena_title">You’ll Give</string>
+
+
+    <string name="net_balance_title">Net Balance</string>
+    <string name="net_lena">You are owed</string>
+    <string name="net_dena">You owe</string>
+    <string name="balance_settled">All accounts are settled</string>
+
+    <string name="btn_recent_transactions">Recent transactions</string>
+    <string name="title_recent_transactions">Recent transactions</string>
+    <string name="empty_recent_transactions">No transactions yet</string>
+    <string name="empty_ledger_title">Welcome to Vyavhar Book</string>
+
+    <string name="btn_add_first_person">Add your first person</string>
+    <string name="title_my_khata">My Khata</string>
+    <string name="subtitle_my_khata">All your people and their balances in one place.</string>
+    <string name="btn_add_person">Add Person</string>
+    <string name="hint_search_khata">Search name or mobile number</string>
+    <string name="balance_you_get">You’ll Get %1$s</string>
+    <string name="balance_you_give">You’ll Give %1$s</string>
+    <string name="account_settled">Settled</string>
+    <string name="title_account_balance">Outstanding Balance</string>
+    <string name="status_person_owes">owes you</string>
+    <string name="status_you_owe">you owe</string>
+    <string name="btn_you_gave">You Gave</string>
+    <string name="btn_you_received">You Received</string>
+    <string name="title_transaction_history">Transaction History</string>
+    <string name="title_add_transaction">Add Transaction</string>
+    <string name="title_edit_transaction">Edit Transaction</string>
+    <string name="hint_description">Description (optional)</string>
+    <string name="label_transaction_date">Date</string>
+    <string name="error_amount_required">Enter an amount greater than zero.</string>
+    <string name="error_phone_invalid">Enter a valid mobile number.</string>
+    <string name="error_amount_invalid">Enter a valid amount.</string>
+    <string name="msg_transaction_saved">Transaction saved</string>
+    <string name="msg_transaction_deleted">Transaction deleted</string>
+    <string name="dialog_delete_transaction_title">Delete transaction?</string>
+    <string name="dialog_delete_transaction_message">This transaction will be removed and the balance recalculated.</string>
+    <string name="title_opening_balance">Opening Balance (optional)</string>
+    <string name="label_opening_lena">You’ll Get</string>
+    <string name="label_opening_dena">You’ll Give</string>
+    <string name="legacy_imported">Imported from earlier records</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_my_khata">My Khata</string>
+    <string name="recent_transaction_format">%1$s · %2$s</string>
+    <string name="status_balance_format">%1$s owes you</string>
+    <string name="status_you_owe_format">You owe %1$s</string>
+    <string name="label_theme">Appearance</string>
+    <string name="theme_system">Follow device</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+</resources>

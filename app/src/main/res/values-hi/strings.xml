@@ -1,0 +1,223 @@
+<resources>
+    <!-- Hindi (हिन्दी) Translations -->
+    <string name="app_name">VYAVHAR BOOK</string>
+    <string name="home_title">VYAVHAR BOOK</string>
+    <string name="empty_events_title">अभी तक कोई कार्यक्रम नहीं</string>
+    <string name="empty_events_desc">नया विवाह या समारोह जोड़ने के लिए + बटन दबाएं।</string>
+    <string name="btn_new_event">नया कार्यक्रम</string>
+
+    <!-- Add/Edit Event -->
+    <string name="add_event_title">कार्यक्रम जोड़ें</string>
+    <string name="edit_event_title">कार्यक्रम बदलें</string>
+    <string name="label_event_name">कार्यक्रम का नाम</string>
+    <string name="label_event_type">कार्यक्रम का प्रकार</string>
+    <string name="label_event_date">तारीख</string>
+    <string name="label_event_category">श्रेणी</string>
+    <string name="label_notes">नोट (वैकल्पिक)</string>
+    <string name="btn_save">सुरक्षित करें</string>
+    <string name="btn_save_next">सुरक्षित करें और अगला</string>
+    <string name="error_empty_name">नाम खाली नहीं हो सकता</string>
+    <string name="msg_event_added">कार्यक्रम जोड़ा गया</string>
+    <string name="msg_event_updated">कार्यक्रम अपडेट किया गया</string>
+    
+    <string name="type_wedding">शादी</string>
+    <string name="type_engagement">सगाई</string>
+    <string name="type_housewarming">गृह प्रवेश</string>
+    <string name="type_baby_function">गोद भराई</string>
+    <string name="type_birthday">जन्मदिन</string>
+    <string name="type_other">अन्य</string>
+
+    <string name="cat_my_function">मेरा कार्यक्रम (उपहार प्राप्त)</string>
+    <string name="cat_other_function">किसी और का कार्यक्रम (उपहार दिया)</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">कार्यक्रम हटाएं?</string>
+    <string name="dialog_delete_message">क्या आप वाकई इस कार्यक्रम और इसकी सभी प्रविष्टियों को हटाना चाहते हैं? यह क्रिया वापस नहीं ली जा सकती।</string>
+    <string name="btn_delete">हटाएं</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_ok">ठीक है</string>
+    
+    <!-- Item Event -->
+    <string name="entries_count">%1$d प्रविष्टियां</string>
+    <string name="events_count">%1$d प्रसंग</string>
+    <string name="currency_symbol">₹</string>
+
+    <!-- Add Entry -->
+    <string name="add_entry_title">प्रविष्टि जोड़ें</string>
+    <string name="edit_entry_title">प्रविष्टि बदलें</string>
+    <string name="label_person_name">व्यक्ति का नाम</string>
+    <string name="label_village">गांव/शहर</string>
+    <string name="label_amount">राशि (रुपये)</string>
+    <string name="label_gift_type">प्रविष्टि का प्रकार</string>
+    <string name="type_cash">नकद</string>
+    <string name="type_gift">उपहार (वस्तु)</string>
+    <string name="label_gift_desc">उपहार का विवरण</string>
+    <string name="label_entry_note">नोट (वैकल्पिक)</string>
+    
+    <string name="chip_101">₹101</string>
+    <string name="chip_251">₹251</string>
+    <string name="chip_501">₹501</string>
+    <string name="chip_1001">₹1,001</string>
+    <string name="chip_2101">₹2,101</string>
+    <string name="chip_5001">₹5,001</string>
+
+    <string name="duplicate_title">संभावित डुप्लिकेट</string>
+    <string name="duplicate_message">इस व्यक्ति के लिए इसी राशि की प्रविष्टि पहले से मौजूद है। फिर भी जोड़ें?</string>
+    <string name="btn_add_anyway">फिर भी जोड़ें</string>
+    <string name="msg_entry_saved">प्रविष्टि सुरक्षित की गई</string>
+    
+    <!-- Search & Home -->
+    <string name="hint_search_people">लोग खोजें...</string>
+    <string name="section_recent_events">हाल के कार्यक्रम</string>
+    <string name="section_search_results">\"%1$s\" से मिलते-जुलते लोग</string>
+    <string name="empty_search_title">कोई व्यक्ति नहीं मिला</string>
+    <string name="empty_search_desc">कोई अन्य नाम या गांव खोजने का प्रयास करें।</string>
+
+    <string name="menu_backup">बैकअप लें</string>
+    <string name="menu_restore">डेटा बहाल करें</string>
+    <string name="msg_backup_success">बैकअप सफलतापूर्वक सुरक्षित किया गया</string>
+    <string name="msg_backup_failed">बैकअप विफल: %1$s</string>
+    <string name="msg_restore_success">डेटा सफलतापूर्वक बहाल किया गया</string>
+    <string name="msg_restore_failed">बहाली विफल: %1$s</string>
+    <string name="dialog_restore_title">डेटा बहाल करें</string>
+    <string name="dialog_restore_message">यह वर्तमान सभी कार्यक्रमों, लोगों और प्रविष्टियों को बैकअप फ़ाइल के डेटा से बदल देगा। इसे वापस नहीं किया जा सकता। आगे बढ़ें?</string>
+    <string name="msg_event_deleted">कार्यक्रम हटा दिया गया</string>
+
+    <!-- Event Detail -->
+    <string name="menu_export_pdf">PDF के रूप में निर्यात करें</string>
+    <string name="menu_export_csv">CSV के रूप में निर्यात करें</string>
+    <string name="empty_no_results">\"%1$s\" के लिए कोई परिणाम नहीं</string>
+    <string name="empty_no_entries">अभी तक कोई प्रविष्टि नहीं</string>
+    <string name="dialog_delete_entry_title">प्रविष्टि हटाएं</string>
+    <string name="dialog_delete_entry_message">क्या आप वाकई %1$s के लिए इस प्रविष्टि को हटाना चाहते हैं?</string>
+    <string name="msg_entry_deleted">प्रविष्टि हटा दी गई</string>
+    <string name="btn_undo">वापस लाएं</string>
+    <string name="msg_pdf_success">PDF सफलतापूर्वक निर्यात किया गया</string>
+    <string name="msg_pdf_failed">PDF निर्यात विफल: %1$s</string>
+    <string name="msg_csv_success">CSV सफलतापूर्वक निर्यात किया गया</string>
+    <string name="msg_csv_failed">CSV निर्यात विफल: %1$s</string>
+    <string name="label_total_cash">कुल नकद</string>
+    <string name="label_total_entries">कुल प्रविष्टियां</string>
+    <string name="hint_last_received">पिछली बार प्राप्त: %1$s %2$d (%3$s, %4$s)</string>
+
+    <!-- People & Person Detail -->
+    <string name="title_people">लोग</string>
+    <string name="hint_search_name_village">नाम या गांव खोजें</string>
+    <string name="label_village_display">गांव: %1$s</string>
+    <string name="label_net_balance">कुल शेष</string>
+    <string name="title_person_detail">व्यक्ति का विवरण</string>
+    <string name="label_relation_display">संबंध: %1$s</string>
+    <string name="label_cash_summary">नकद सारांश</string>
+    <string name="label_received">प्राप्त</string>
+    <string name="label_given">दिया</string>
+    <string name="title_suggestion">वापसी उपहार सुझाव</string>
+    <string name="msg_suggestion_text">उन्होंने %3$s में %4$s को %1$s %2$d दिए थे।</string>
+    <string name="msg_no_suggestion">संदर्भ के लिए प्राप्त नकद उपहारों का कोई पिछला रिकॉर्ड उपलब्ध नहीं है।</string>
+    <string name="title_history">व्यवहार इतिहास</string>
+    <string name="menu_edit">बदलें</string>
+    <string name="dialog_delete_person_title">व्यक्ति हटाएं</string>
+    <string name="dialog_delete_person_message">क्या आप वाकई %1$s को हटाना चाहते हैं?</string>
+    <string name="dialog_cannot_delete_title">व्यक्ति को हटाया नहीं जा सकता</string>
+    <string name="dialog_cannot_delete_message">इस व्यक्ति की सिस्टम में %1$d प्रविष्टियां हैं। रिकॉर्ड की अखंडता बनाए रखने के लिए, आप उपहार रिकॉर्ड वाले व्यक्ति को नहीं हटा सकते।</string>
+    <string name="msg_person_deleted">व्यक्ति हटा दिया गया</string>
+    
+    <!-- Add Edit Person -->
+    <string name="title_add_person">व्यक्ति जोड़ें</string>
+    <string name="title_edit_person">व्यक्ति बदलें</string>
+    <string name="label_full_name">पूरा नाम</string>
+    <string name="label_relation">संबंध (जैसे भाई, दोस्त)</string>
+    <string name="label_phone">फ़ोन नंबर</string>
+    <string name="btn_save_changes">बदलाव सुरक्षित करें</string>
+    <string name="msg_person_added">व्यक्ति जोड़ा गया</string>
+    <string name="msg_person_updated">व्यक्ति का विवरण अपडेट किया गया</string>
+
+    <!-- Settings & Language -->
+    <string name="menu_settings">सेटिंग्स</string>
+    <string name="title_settings">सेटिंग्स</string>
+    <string name="label_language">ऐप की भाषा</string>
+    <string name="lang_en">English</string>
+    <string name="lang_gu">ગુજરાતી (Gujarati)</string>
+    <string name="lang_hi">हिन्दी</string>
+
+    <!-- Generic Labels -->
+    <string name="label_unknown">अज्ञात</string>
+    <string name="label_gift_display">उपहार: %1$s</string>
+    <string name="label_gift_item">उपहार वस्तु</string>
+    <string name="label_date_header">तारीख: %1$s</string>
+    <string name="pdf_header_name">नाम</string>
+    <string name="pdf_header_village">गांव</string>
+    <string name="pdf_header_amount">राशि</string>
+    <string name="pdf_header_type">प्रकार</string>
+    <string name="app_version">संस्करण %1$s</string>
+
+    <!-- Redesign Overview & Navigation -->
+
+
+    <string name="overview_total_events">कुल प्रसंग</string>
+    <string name="overview_total_amount">कुल दर्ज व्यवहार</string>
+    <string name="overview_total_entries">कुल प्रविष्टियां</string>
+    <string name="card_overview_title">बहीखाता सारांश</string>
+    <string name="title_privacy_policy">गोपनीयता और डेटा सुरक्षा</string>
+    <string name="desc_privacy_policy">100% ऑफ़लाइन और निजी। आपकी बहीखाता जानकारी केवल इसी डिवाइस पर सुरक्षित रहती है।</string>
+    <string name="section_backup_restore">बैकअप और रिस्टोर</string>
+    <string name="desc_backup">पूरे डेटाबेस का बैकअप JSON फाइल में सुरक्षित करें</string>
+    <string name="desc_restore">पहले से सहेजी गई JSON फाइल से डेटा पुनर्स्थापित करें</string>
+    <string name="label_quick_shagun">त्वरित शगुन राशि</string>
+    <string name="empty_people_title">योगदान दर्ज करने पर लोग यहाँ दिखाई देंगे।</string>
+    <string name="a11y_edit_event">%1$s बदलें</string>
+    <string name="a11y_delete_event">%1$s हटाएं</string>
+
+
+    <string name="total_lena_title">आपको मिलेंगे</string>
+    <string name="total_dena_title">आपको देने हैं</string>
+
+
+    <string name="net_balance_title">कुल बकाया</string>
+    <string name="net_lena">आपको मिलने हैं</string>
+    <string name="net_dena">आपको देने हैं</string>
+    <string name="balance_settled">सभी खाते बराबर हैं</string>
+
+    <string name="btn_recent_transactions">हाल के लेन-देन</string>
+    <string name="title_recent_transactions">हाल के लेन-देन</string>
+    <string name="empty_recent_transactions">अभी कोई लेन-देन नहीं है</string>
+    <string name="empty_ledger_title">व्यवहार बुक में आपका स्वागत है</string>
+
+    <string name="btn_add_first_person">पहला व्यक्ति जोड़ें</string>
+    <string name="title_my_khata">मेरी खाता-बही</string>
+    <string name="subtitle_my_khata">सभी लोगों और उनके बकाया का हिसाब।</string>
+    <string name="btn_add_person">व्यक्ति जोड़ें</string>
+    <string name="hint_search_khata">नाम या मोबाइल नंबर खोजें</string>
+    <string name="balance_you_get">आपको मिलेंगे %1$s</string>
+    <string name="balance_you_give">आपको देने हैं %1$s</string>
+    <string name="account_settled">हिसाब बराबर</string>
+    <string name="title_account_balance">बाकी राशि</string>
+    <string name="status_person_owes">आपको देने हैं</string>
+    <string name="status_you_owe">आपको देने हैं</string>
+    <string name="btn_you_gave">आपने दिए</string>
+    <string name="btn_you_received">आपको मिले</string>
+    <string name="title_transaction_history">लेन-देन का इतिहास</string>
+    <string name="title_add_transaction">लेन-देन जोड़ें</string>
+    <string name="title_edit_transaction">लेन-देन बदलें</string>
+    <string name="hint_description">विवरण (वैकल्पिक)</string>
+    <string name="label_transaction_date">तारीख</string>
+    <string name="error_amount_required">शून्य से अधिक राशि दर्ज करें।</string>
+    <string name="error_phone_invalid">सही मोबाइल नंबर दर्ज करें।</string>
+    <string name="error_amount_invalid">सही राशि दर्ज करें।</string>
+    <string name="msg_transaction_saved">लेन-देन सहेजा गया</string>
+    <string name="msg_transaction_deleted">लेन-देन हटाया गया</string>
+    <string name="dialog_delete_transaction_title">लेन-देन हटाएं?</string>
+    <string name="dialog_delete_transaction_message">लेन-देन हटेगा और बाकी राशि फिर से जोड़ी जाएगी।</string>
+    <string name="title_opening_balance">शुरुआती बकाया (वैकल्पिक)</string>
+    <string name="label_opening_lena">आपको मिलेंगे</string>
+    <string name="label_opening_dena">आपको देने हैं</string>
+    <string name="legacy_imported">पुराने रिकॉर्ड से आयातित</string>
+    <string name="tab_home">होम</string>
+    <string name="tab_my_khata">मेरी खाता-बही</string>
+    <string name="recent_transaction_format">%1$s · %2$s</string>
+    <string name="status_balance_format">%1$s आपको देने हैं</string>
+    <string name="status_you_owe_format">आपको %1$s को देने हैं</string>
+    <string name="label_theme">दिखावट</string>
+    <string name="theme_system">डिवाइस के अनुसार</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing & Margins -->
+    <dimen name="spacing_micro">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+
+    <!-- Card & Corner Radii -->
+    <dimen name="card_corner_small">10dp</dimen>
+    <dimen name="card_corner_medium">16dp</dimen>
+    <dimen name="card_corner_large">20dp</dimen>
+    <dimen name="button_corner_radius">14dp</dimen>
+    <dimen name="chip_corner_radius">12dp</dimen>
+
+    <!-- Elevations -->
+    <dimen name="card_elevation_subtle">1.5dp</dimen>
+    <dimen name="card_elevation_prominent">3dp</dimen>
+    <dimen name="fab_elevation">4dp</dimen>
+
+    <!-- Heights & Sizes -->
+    <dimen name="button_height_primary">56dp</dimen>
+    <dimen name="button_height_secondary">48dp</dimen>
+    <dimen name="input_field_min_height">56dp</dimen>
+    <dimen name="app_logo_header_size">40dp</dimen>
+    <dimen name="app_logo_large">84dp</dimen>
+</resources>
